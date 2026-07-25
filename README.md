@@ -174,7 +174,7 @@ Every code change is validated through:
 
 **Team**: Scaletron AI Collective  
 **Location**: India  
-**Project Lead**: Utkarsh Bahuguna
+**Project Lead**: Mallika Suri
 
 Built for the Agentverse - The Era of Autonomous AI Hackathon.
 
